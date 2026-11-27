@@ -1,0 +1,5 @@
+2026-11-13 05:56:49,520 | INFO | Application started with input /mnt/data/os_resource_manager/sample_input.json
+2026-11-13 05:56:51,263 | INFO | Failed to extract font properties from /usr/share/fonts/opentype/cantarell/Cantarell-VF.otf: Can not load face (SFNT font table missing; error code 0x8e)
+2026-11-13 05:56:51,575 | INFO | Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Can not load face (unknown file format; error code 0x2)
+2026-11-13 05:56:51,732 | INFO | generated new fontManager
+2026-11-13 05:56:52,409 | INFO | Full simulation and report export completed
