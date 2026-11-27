@@ -1,0 +1,25 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_safe_snapshot (test_simulator.TestDeadlock.test_safe_snapshot) ... ok
+test_unsafe_snapshot (test_simulator.TestDeadlock.test_unsafe_snapshot) ... ok
+test_fcfs_movement (test_simulator.TestDisk.test_fcfs_movement) ... ok
+test_sstf (test_simulator.TestDisk.test_sstf) ... ok
+test_first_fit (test_simulator.TestMemory.test_first_fit) ... ok
+test_unallocated (test_simulator.TestMemory.test_unallocated) ... ok
+test_fcfs_waiting (test_simulator.TestScheduling.test_fcfs_waiting) ... ok
+test_invalid_quantum (test_simulator.TestScheduling.test_invalid_quantum) ... ok
+test_round_robin_completes_all (test_simulator.TestScheduling.test_round_robin_completes_all) ... ok
+test_sjf_runs_short_job_when_available (test_simulator.TestScheduling.test_sjf_runs_short_job_when_available) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

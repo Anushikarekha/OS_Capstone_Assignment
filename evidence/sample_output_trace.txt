@@ -1,0 +1,45 @@
+
+=== CPU SCHEDULING ===
+FCFS         | Avg waiting:   4.75 | Avg turnaround:   8.75
+  Gantt: P1[0-7] -> P2[7-11] -> P3[11-12] -> P4[12-16]
+SJF          | Avg waiting:    4.0 | Avg turnaround:    8.0
+  Gantt: P1[0-7] -> P3[7-8] -> P2[8-12] -> P4[12-16]
+Round Robin  | Avg waiting:    5.0 | Avg turnaround:    9.0
+  Gantt: P1[0-2] -> P2[2-4] -> P1[4-6] -> P3[6-7] -> P2[7-9] -> P4[9-11] -> P1[11-13] -> P4[13-15] -> P1[15-16]
+
+=== MEMORY ALLOCATION ===
+First Fit:
+  R1 (212 KB): ALLOCATED, block=2
+  R2 (417 KB): ALLOCATED, block=5
+  R3 (112 KB): ALLOCATED, block=2
+  R4 (426 KB): NOT ALLOCATED, block=None
+  Remaining blocks: [100, 176, 200, 300, 183] | Free total: 959 KB
+Best Fit:
+  R1 (212 KB): ALLOCATED, block=4
+  R2 (417 KB): ALLOCATED, block=2
+  R3 (112 KB): ALLOCATED, block=3
+  R4 (426 KB): ALLOCATED, block=5
+  Remaining blocks: [100, 83, 88, 88, 174] | Free total: 533 KB
+
+=== DEADLOCK / BANKER'S SAFETY ===
+Safe state: True
+Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+Unfinished: []
+
+=== DISK SCHEDULING ===
+FCFS: order=[98, 183, 37, 122, 14, 124, 65, 67], total head movement=640, average seek=80.0
+SSTF: order=[65, 67, 37, 14, 98, 122, 124, 183], total head movement=236, average seek=29.5
+
+Export complete: /mnt/data/os_resource_manager/output (chart generated: True)
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

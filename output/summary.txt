@@ -1,0 +1,14 @@
+OS RESOURCE MANAGER - PERFORMANCE SUMMARY
+================================================
+CPU:
+  FCFS: {'average_waiting': 4.75, 'average_turnaround': 8.75}
+  SJF: {'average_waiting': 4.0, 'average_turnaround': 8.0}
+  Round Robin: {'average_waiting': 5.0, 'average_turnaround': 9.0}
+Deadlock:
+  safe: True
+  safe_sequence: ['P1', 'P3', 'P4', 'P0', 'P2']
+  need: [[7, 4, 3], [1, 2, 2], [6, 0, 0], [0, 1, 1], [4, 3, 1]]
+  unfinished_processes: []
+Disk:
+  FCFS: {'total_head_movement': 640, 'average_seek': 80.0}
+  SSTF: {'total_head_movement': 236, 'average_seek': 29.5}
